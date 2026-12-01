@@ -20,7 +20,7 @@
     var BASE        = 'https://uafix.net';
     var PAGE_URL    = BASE + '/films/new_netflix_film_ua/';
     // Адреса вашого Cloudflare Worker (див. uafix_worker.js), напр. 'https://uafix-proxy.romero053.workers.dev/?url={url}'
-    var WORKER_URL  = '';
+    var WORKER_URL  = 'https://uaflix.romero053.workers.dev/?url={url}';
     var MAX_ITEMS   = 20;
     var AUTOPLAY_MS = 8000;
     var CACHE_TTL   = 30 * 60 * 1000;
